@@ -1,5 +1,3 @@
-Welcome to the pwned-search wiki!
-
 Pwned Passwords are more than half a billion passwords which have previously been exposed in data breaches. Each password is stored as a SHA-1 hash of a UTF-8 encoded password.
 In order to protect the value of the source password being searched for, only the first 5 characters of a SHA-1 password hash to be passed to the API.
 ```
